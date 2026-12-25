@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chesscadence": {
+      "type": "http",
+      "url": "https://chesscadence.com/mcp"
+    }
+  }
+}

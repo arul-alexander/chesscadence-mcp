@@ -36,9 +36,15 @@ The engine (Stockfish) runs in the player's browser when they open the review. T
 
 Full guide: https://chesscadence.com/developers/mcp
 
+## Plugin for Claude: Chess Game Review
+
+Paste a finished chess game. Claude uses Stockfish to check every move, explains up to three turning points and
+compares your blunders with the typical number at your rating. The plugin is in
+[`plugins/chesscadence-game-review`](plugins/chesscadence-game-review), with its own README.
+
 ## Privacy
 
-Requests are answered and not stored. For `player_ratings`, we send the username to Chess.com or Lichess and
+Requests to the MCP server are answered and not stored. For `player_ratings`, we send the username to Chess.com or Lichess and
 cache the answer for ten minutes. We count tool calls by tool name, assistant app and outcome, without
 their content. See https://chesscadence.com/privacy
 
@@ -46,4 +52,4 @@ their content. See https://chesscadence.com/privacy
 
 Open an issue here or write to hello@chesscadence.com.
 
-The ChessCadence app itself is closed source; this repository holds the public MCP listing and documentation.
+The ChessCadence app itself is closed source; this repository holds the public MCP listing, the plugin for Claude and documentation.

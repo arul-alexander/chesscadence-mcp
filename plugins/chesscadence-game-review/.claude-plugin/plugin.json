@@ -1,0 +1,25 @@
+{
+  "name": "chesscadence-game-review",
+  "displayName": "Chess Game Review by ChessCadence",
+  "version": "1.0.0",
+  "description": "Paste a finished chess game. Claude uses Stockfish to check every move, explains up to three turning points and compares your blunders with the typical number at your rating. You also get a link to the full review. Free, no ChessCadence account needed.",
+  "author": {
+    "name": "ChessCadence",
+    "url": "https://chesscadence.com"
+  },
+  "homepage": "https://chesscadence.com/developers/mcp",
+  "repository": "https://github.com/arul-alexander/chesscadence-mcp",
+  "license": "MIT",
+  "keywords": [
+    "chess",
+    "chess game review",
+    "chess analysis",
+    "stockfish",
+    "pgn",
+    "blunders"
+  ],
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://chesscadence.com/privacy",
+  "termsOfServiceUrl": "https://chesscadence.com/terms",
+  "supportUrl": "https://chesscadence.com/developers/mcp"
+}
