@@ -9,10 +9,22 @@ Listed in the official MCP Registry as `com.chesscadence/chesscadence`.
 
 | Tool | What it does |
 | --- | --- |
-| `opening_stats` | How an opening scores at each rating band, from 40,954 rated blitz and rapid games |
-| `rating_benchmarks` | Typical mistake rates for players at a given rating |
 | `review_game` | Turns a Chess.com or Lichess game link into a free ChessCadence review link |
-| `review_pgn` | Turns a PGN into a free ChessCadence review link |
+| `review_pgn` | Reads the players, result, opening and length from a PGN and gives a free review link |
+| `player_ratings` | Current bullet, blitz and rapid ratings of a Chess.com or Lichess player, and the share of players below each |
+| `rating_percentile` | The share of Chess.com or Lichess players with a lower rating |
+| `rating_benchmarks` | Typical mistake rates for players at a given rating |
+| `rating_change` | Expected score and Elo change after a win, a draw or a loss |
+| `opening_guide` | The idea, plans for both sides and common mistakes in an opening |
+| `identify_opening` | Names an opening from its moves, with ECO code |
+| `popular_moves` | Which moves players at a rating choose next, from 40,954 rated blitz and rapid games |
+| `opening_stats` | How an opening scores at each rating band, from the same games |
+| `describe_position` | Facts about a position given as FEN: material, check, legal moves |
+| `daily_puzzle` | The puzzle of the day at three levels |
+
+`player_ratings` reads public ratings from Chess.com or Lichess. All other tools use data on our own server.
+ChatGPT currently has four tools: `review_game`, `review_pgn`, `opening_stats` and `rating_benchmarks`.
+ChessCadence is independent and not affiliated with Chess.com or Lichess.
 
 The engine (Stockfish) runs in the player's browser when they open the review. The tools return facts and a link.
 
@@ -26,7 +38,8 @@ Full guide: https://chesscadence.com/developers/mcp
 
 ## Privacy
 
-Requests are answered and not stored. We count tool calls by tool name, assistant app and outcome, without
+Requests are answered and not stored. For `player_ratings`, we send the username to Chess.com or Lichess and
+cache the answer for ten minutes. We count tool calls by tool name, assistant app and outcome, without
 their content. See https://chesscadence.com/privacy
 
 ## Issues
