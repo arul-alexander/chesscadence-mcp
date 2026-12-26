@@ -35,6 +35,7 @@ For `analyze_game` and `analyze_position`, Stockfish 19 runs on our own server. 
 - **Claude Code:** `claude mcp add --transport http chesscadence https://chesscadence.com/mcp`
 - **Claude (web and desktop):** open the Connectors page, select + next to Connectors, search for ChessCadence and select Connect. Not in the list? Add a custom connector with the URL `https://chesscadence.com/mcp`
 - **ChatGPT:** Settings, Connectors (developer mode), add `https://chesscadence.com/mcp`
+- **Gemini CLI:** `gemini extensions install https://github.com/arul-alexander/chesscadence-mcp`
 
 Full guide: https://chesscadence.com/developers/mcp
 
@@ -43,6 +44,14 @@ Full guide: https://chesscadence.com/developers/mcp
 Paste a finished chess game. Claude uses Stockfish to check every move, explains up to three turning points and
 compares your blunders with the typical number at your rating. The plugin is in
 [`plugins/chesscadence-game-review`](plugins/chesscadence-game-review), with its own README.
+
+## The same guide for other assistants
+
+The files in the main folder are the package for assistants other than Claude: `gemini-extension.json` for Gemini CLI, and `plugin.json`
+with `mcp.json` in the open Agent Plugins format. Both load the connector and
+[`skills/review-chess-game`](skills/review-chess-game/SKILL.md), which tells the assistant how to explain a checked game.
+
+The guide has the same content as the one in the plugin for Claude. A change to one goes into the other, too.
 
 ## Privacy
 
@@ -54,4 +63,4 @@ their content. See https://chesscadence.com/privacy
 
 Open an issue here or write to hello@chesscadence.com.
 
-The ChessCadence app itself is closed source; this repository holds the public MCP listing, the plugin for Claude and documentation.
+The ChessCadence app itself is closed source; this repository holds the public MCP listing, the plugin for Claude, the package for other assistants and documentation.
