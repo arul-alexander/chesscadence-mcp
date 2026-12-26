@@ -18,7 +18,7 @@
     "pgn",
     "blunders"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://chesscadence.com/privacy",
   "termsOfServiceUrl": "https://chesscadence.com/terms",
   "supportUrl": "https://chesscadence.com/developers/mcp"
