@@ -22,30 +22,32 @@ The typical numbers come from our study of 74,832 rated games, analyzed with the
 
 ## How it works
 
-The skill runs a script where Claude runs code: in Claude's own workspace in chat, or on your computer in Claude Code. The script needs Node.js and curl. On its first run, it downloads two Stockfish 19 files (about 2 MB in total) from the public npm registry, registry.npmjs.org. It checks that they are exactly the files it expects and keeps them in the temporary files folder. If the download is blocked, Claude tells you that it could not check the game and gives you a link to review it on our website instead.
+The plugin has two parts: instructions for Claude and the ChessCadence connector (https://chesscadence.com/mcp). Claude sends the moves to our server. Stockfish 19 checks every move at depth 12, then checks the turning points again at up to depth 18. That usually takes 5 to 30 seconds, a long game more. Claude explains what the engine found. Stockfish runs on our server, so you don't need to download it.
 
-The plugin also includes the ChessCadence connector (https://chesscadence.com/mcp), for questions about openings, ratings and the daily puzzle. The game review works without it.
+If Stockfish on our server is busy or has reached its daily limit, you usually get a link that opens the review in your browser instead.
+
+The connector also answers questions about openings, ratings and the daily puzzle.
 
 ## Limits
 
-- One game at a time, standard chess only
+- One game at a time, standard chess only, up to 200 moves
 - Not for a game that is still being played, and not for a position from one
 - One game says little about your habits. Two blunders might be typical for you or just a bad day
-- A link to a game is not enough: the script cannot open Chess.com or Lichess. Paste the PGN
+- A link to a game is not enough for an explanation: paste the PGN
 
 ## Data
 
-When you paste a game into Claude, you share it with Claude. The review script does not send it anywhere else. What happens when you open the link to our website depends on the game:
+When you have a game checked, Claude sends the full PGN to chesscadence.com, including any player names and ratings it contains. We use this data only to answer your request and don't store it. We count calls by tool name, assistant app and outcome, but don't record their content. When you ask for a player's rating, we send the username to Chess.com or Lichess.
+
+What happens when you open the link to our website depends on the game:
 
 - Lichess games and some Chess.com games: the link contains the game ID, and our website loads the game from that site.
 - Any other game: the link contains the player names and moves after the # sign. Browsers do not send that part of a link to the server.
 
-Stockfish then reviews the game in your browser. The link also tells our website that the visit came from this plugin, so we can count those visits.
-
-If you connect the ChessCadence connector, your questions to it go to chesscadence.com. We answer them without storing them and count calls by tool name, assistant app and outcome. For player ratings, we send the username to Chess.com or Lichess. Details: https://chesscadence.com/privacy
+Stockfish then reviews the game in your browser. Details: https://chesscadence.com/privacy
 
 ## Support
 
 hello@chesscadence.com, or an issue in this repository.
 
-ChessCadence is independent and not affiliated with Chess.com, Lichess or the Stockfish project. Stockfish is free software under the GPL, version 3. It is downloaded from npm and is not part of this plugin.
+ChessCadence is independent and not affiliated with Chess.com, Lichess or the Stockfish project. Stockfish is free software under the GPL, version 3. It runs on our server and is not part of this plugin.
