@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chesscadence",
+  "version": "1.1.0",
+  "description": "Chess game review and analysis with Stockfish. Paste a finished game to see the moves that decided it, compare your blunders with your rating, and look up openings, ratings and the daily puzzle.",
+  "author": { "name": "ChessCadence", "url": "https://chesscadence.com" },
+  "homepage": "https://chesscadence.com/developers/mcp",
+  "repository": "https://github.com/arul-alexander/chesscadence-mcp",
+  "license": "MIT",
+  "keywords": ["chess", "chess game review", "chess analysis", "stockfish", "pgn", "blunders", "chess openings"]
+}
