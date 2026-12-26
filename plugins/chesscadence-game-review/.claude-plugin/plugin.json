@@ -1,8 +1,8 @@
 {
   "name": "chesscadence-game-review",
   "displayName": "Chess Game Review by ChessCadence",
-  "version": "1.0.0",
-  "description": "Paste a finished chess game. Claude uses Stockfish to check every move, explains up to three turning points and compares your blunders with the typical number at your rating. You also get a link to the full review. Free, no ChessCadence account needed.",
+  "version": "1.1.0",
+  "description": "Paste a finished chess game. Stockfish checks every move, and Claude explains up to three turning points and compares your blunder count with what is typical at your rating. You also get a link to the full review. Free, no ChessCadence account needed.",
   "author": {
     "name": "ChessCadence",
     "url": "https://chesscadence.com"

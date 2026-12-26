@@ -2,14 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.chesscadence/chesscadence",
   "title": "ChessCadence",
-  "description": "Chess game review links, player ratings, opening guides, rating statistics and a daily puzzle. Free.",
+  "description": "Stockfish checks chess games. Ratings, opening guides, statistics and a daily puzzle. Free.",
   "websiteUrl": "https://chesscadence.com/developers/mcp",
   "repository": { "url": "https://github.com/arul-alexander/chesscadence-mcp", "source": "github" },
   "icons": [
     { "src": "https://chesscadence.com/img/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
     { "src": "https://chesscadence.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
   ],
-  "version": "1.0.3",
+  "version": "1.0.4",
   "remotes": [
     { "type": "streamable-http", "url": "https://chesscadence.com/mcp" }
   ]

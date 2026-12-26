@@ -9,6 +9,8 @@ Listed in the official MCP Registry as `com.chesscadence/chesscadence`.
 
 | Tool | What it does |
 | --- | --- |
+| `analyze_game` | Checks every move of a finished game with Stockfish: up to three turning points with the better move, and your blunders beside the typical number at your rating |
+| `analyze_position` | The three best moves in a position, with lines and winning chances, and the same for up to four moves you ask about |
 | `review_game` | Turns a Chess.com or Lichess game link into a free ChessCadence review link |
 | `review_pgn` | Reads the players, result, opening and length from a PGN and gives a free review link |
 | `player_ratings` | Current bullet, blitz and rapid ratings of a Chess.com or Lichess player, and the share of players below each |
@@ -26,7 +28,7 @@ Listed in the official MCP Registry as `com.chesscadence/chesscadence`.
 ChatGPT currently has four tools: `review_game`, `review_pgn`, `opening_stats` and `rating_benchmarks`.
 ChessCadence is independent and not affiliated with Chess.com or Lichess.
 
-The engine (Stockfish) runs in the player's browser when they open the review. The tools return facts and a link.
+For `analyze_game` and `analyze_position`, Stockfish 19 runs on our own server. When you open a review link, Stockfish runs in your browser.
 
 ## Add it
 
@@ -44,7 +46,7 @@ compares your blunders with the typical number at your rating. The plugin is in
 
 ## Privacy
 
-Requests to the MCP server are answered and not stored. For `player_ratings`, we send the username to Chess.com or Lichess and
+Requests to the MCP server are answered and not stored, the moves of your game included. For `player_ratings`, we send the username to Chess.com or Lichess and
 cache the answer for ten minutes. We count tool calls by tool name, assistant app and outcome, without
 their content. See https://chesscadence.com/privacy
 
